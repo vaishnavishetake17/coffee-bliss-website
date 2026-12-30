@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Bliss - Coffee Shop</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #321b10;
+    background: #fffaf6;
+}
+
+/* NAVIGATION */
+header {
+    background: #32180c;
+    padding: 15px 4%;
+    border-bottom: 1px solid #79502f;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #fff0db;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-style: italic;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffca82;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    padding: 50px 7%;
+
+    background:
+    linear-gradient(90deg, rgba(35,15,5,.65),
+    rgba(35,15,5,.10)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREYAYiu7FlGFsgswyQh5OqYiu7LutxMT75cfBrvrlEzA&s=10");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+}
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #ffca83;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 18px 0 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffd092;
+    color: #32180c;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    padding: 28px 3%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 25px;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.about img {
+    width: 42%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* MENU */
+.menu {
+    border-left: 1px solid #cbb9a7;
+    padding-left: 25px;
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.menu-card {
+    flex: 1;
+    padding: 10px;
+    border-right: 1px solid #e5d6c9;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+}
+
+.menu-card h3 {
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.menu-card p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* SPECIAL OFFERS */
+.offer {
+    background: #ffe4c8;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.discount {
+    background: #43200e;
+    color: white;
+    border: 5px dotted #e8b77c;
+    border-radius: 50%;
+    min-width: 115px;
+    height: 115px;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.offer p {
+    margin: 12px 0 20px;
+}
+
+/* CONTACT */
+.contact {
+    border-left: 1px solid #cbb9a7;
+    padding: 15px 25px;
+}
+
+.contact p {
+    margin: 14px 0;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background: #32180c;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media(max-width: 850px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        border-left: none;
+        padding: 20px 0;
+    }
+
+    .contact {
+        border-left: none;
+        border-top: 1px solid #cbb9a7;
+        padding-top: 25px;
+    }
+}
+
+@media(max-width: 500px) {
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .menu-container {
+        flex-wrap: wrap;
+    }
+
+    .offer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">☕ Coffee Bliss</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#menu">Coffee Menu</a></li>
+        <li><a href="#offers">Special Offers</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div>
+        <h1>Good Coffee<br>
+        <span>Good Mood ♡</span></h1>
+
+        <p>Start your day with the perfect cup of coffee.</p>
+
+    </div>
+</section>
+
+<div class="main-content">
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/069/018/664/small_2x/fresh-coffee-beans-flying-above-white-cup-image-photo.jpg"
+    alt="Fresh coffee beans">
+
+    <div class="about-text">
+        <h2>About Us</h2>
+
+        <p>
+        At Coffee Bliss, we believe coffee is more
+        than just a drink — it's a feeling.
+        We serve the finest coffee with love and
+        passion, creating a cozy space for you.
+        </p>
+
+       
+    </div>
+
+</section>
+
+<!-- COFFEE MENU -->
+<section class="menu" id="menu">
+
+    <h2>Our Coffee Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/026/549/840/small_2x/hazelnut-cappuccino-in-a-black-cup-isolated-on-white-background-photo.jpg"
+            alt="Hazelnut Cappuccino">
+            <h3>Hazelnut Coffee</h3>
+            <p>₹80</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/072/334/159/small_2x/a-perfectly-crafted-cup-of-hot-cappuccino-with-a-delicate-rosetta-leaf-and-heart-foam-art-design-isolated-on-white-free-photo.jpg"
+            alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>₹100</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/047/142/021/small_2x/a-chocolate-milkshake-with-coffee-beans-and-ice-free-photo.jpg"
+            alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>₹120</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offer" id="offers">
+
+    <div class="discount">
+        20%<br>OFF
+    </div>
+
+    <div>
+        <h2>Special Offers</h2>
+        <p>Get 20% off on your first order!</p>
+
+        <a href="#contact" class="btn"
+        style="background:#351b0e;color:white">
+        Grab Offer →
+        </a>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 112 Coffee Street, Pune </p>
+    <p>✉ hello@coffeebliss.com</p>
+    <p>☎ +91 8668500742</p>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Coffee Bliss. All Rights Reserved.</p>
+    <p>Coffee makes everything better ♥</p>
+</footer>
+
+</body>
+</html>
